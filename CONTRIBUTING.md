@@ -21,5 +21,5 @@ everything written in this repo is lowercase: commit messages, pr titles and bod
 - **tests**: `python tests/suite.py` before every push (setup in the file's header). it holds a copy of windscribe's content script; when windscribe changes theirs, change the copy first.
 - **live check**: the suite uses a stand-in for the browser's share function. check changes in a real browser with windscribe installed: `String(navigator.share)` must contain `[native code]`.
 - **releases**: a user-facing change bumps `@version` and adds a `### <version>` entry under `## changelog` in the readme, in the same commit. a merge to `main` is a release: `.github/workflows/release.yml` makes the tag and the github release, never by hand.
-- **greasy fork**: the page's additional info is [GREASYFORK.md](GREASYFORK.md); update it when user-facing text changes. script and text sync from the raw files on `main`.
+- **greasy fork**: published as [script 614060](https://greasyfork.org/en/scripts/614060-shareback). the page's additional info is [GREASYFORK.md](GREASYFORK.md); update it when user-facing text changes. script and text sync from the raw files on `main`.
 - **actions** are pinned to a commit sha with the version as a comment.

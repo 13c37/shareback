@@ -2,6 +2,8 @@
 
 makes share buttons work again when the [windscribe](https://windscribe.com/) browser extension is installed. works on all sites.
 
+[![greasy fork version](https://img.shields.io/greasyfork/v/614060?label=greasy%20fork)](https://greasyfork.org/en/scripts/614060-shareback)
+[![greasy fork installs](https://img.shields.io/greasyfork/dt/614060?label=installs)](https://greasyfork.org/en/scripts/614060-shareback)
 [![license: mit](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 windscribe's extension replaces the browser's share function (`navigator.share`) with an empty one on every site. the empty one reports success, so a share button that uses it just does nothing, e.g. **share post via …** in x's share menu. shareback gives sites the browser's own function back.
@@ -14,7 +16,7 @@ windscribe's extension replaces the browser's share function (`navigator.share`)
 
 1. install a userscript manager: [violentmonkey](https://violentmonkey.github.io/), [tampermonkey](https://www.tampermonkey.net/) or [scriptcat](https://docs.scriptcat.org/en/).
 2. chrome / edge only: open `chrome://extensions` (or `edge://extensions`), open your manager's **details** and enable **allow user scripts** (on older versions: turn on **developer mode** instead). without this, manifest v3 browsers don't run userscripts.
-3. install the script from the [latest github release](https://github.com/13c37/shareback/releases/latest/download/shareback.user.js), then reload the page.
+3. install the script from **[greasy fork](https://greasyfork.org/en/scripts/614060-shareback)** or from the [latest github release](https://github.com/13c37/shareback/releases/latest/download/shareback.user.js), then reload the page.
 
 updates arrive automatically through your userscript manager.
 
